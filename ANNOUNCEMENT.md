@@ -1,0 +1,3 @@
+# A formal skeleton for the Riemann Hypothesis reduction (Lean 4)
+
+Hi everyone, I'm new here. I've been learning Lean on my own and I put together a small formalization, a skeleton of the Riemann Hypothesis reduction. I used a folding weight κ(a) = a/(1+|a|) to compare the prime count ψ(X) with a smoothed sum, and I proved two bounds in Lean plus the logical piece that ties them together, all with 0 sorry and only the standard axioms. It's not a proof of RH, just the scaffolding with the holes marked. The code is here: https://github.com/Reysek/contrariedad-riemann. I'd really appreciate any feedback, especially on how to make the proofs cleaner. Thanks!
